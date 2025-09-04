@@ -15,9 +15,7 @@
 # 
 # Obrigado ao @7mm5l pelo força e com o conhecimento que me deu usando regex, tanto nesse quanto no BypassCF
 # Link do BypassCF -> github.com/HackerOrientado/BypassCF
-#
-# GPG Pública: 2465B5D3
-#
+
 
 ############################ MÓDULOS 
 use warnings;
